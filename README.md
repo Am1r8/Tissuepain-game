@@ -1,25 +1,20 @@
 # Tissue Pain
 
-A mobile game where you have to pull tissues out of a box and rack up points until you finish the box.
+A phone game about pulling tissues out of a box. You have ten seconds: drag a tissue up for points, and the straighter you pull, the more you get. When the box is empty, push it aside for a new one. The game keeps your best score.
 
-## Features
+The game is [TissueBox](https://github.com/rnike/tissuebox) by rnike, from 2019, with the original pictures and sounds, under the MIT licence. This is my copy from November 2022. The original has a moving picture of the game.
 
-- Simple and addictive gameplay
-- Multiple difficulty levels to challenge yourself
-- Beautiful and realistic tissue box graphics
+## Run it
 
-## Getting Started
+It isn't in any app store. It uses version 0.9 of the Flame game library and was written before Dart had null safety, so it needs an old Flutter. The original was made with Flutter 1.2.1. On a current Flutter it stops with an error.
 
-To get started with Tissue Pull, simply download the app from the App Store or Google Play Store on your mobile device. Once the app is installed, open it and start playing!
+```
+git clone https://github.com/Am1r8/Tissuepain-game
+cd Tissuepain-game
+flutter pub get
+flutter run
+```
 
-## Tips
+It wasn't run in December 2026.
 
-- Try to pull out tissues as quickly as possible to rack up points faster
-- Be careful not to pull out too many tissues at once or you'll lose the game
-- Keep an eye out for special tissue boxes with bonus points or special gameplay mechanics
-
-## Disclaimer
-
-This game is provided as is and is intended for entertainment purposes only. Use at your own risk.
-
-Created By AlPHA With ❤️
+Amir Soleimanian
